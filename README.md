@@ -1,6 +1,6 @@
 # Hi there, I'm Ali Butt! 👋 📊
 
-I am a Data Analyst and Computer Science student at NUML (Class of 2027) based in Multan, Pakistan. I specialize in building end-to-end data pipelines, from SQL extraction and Python cleaning to interactive Power BI dashboards and Machine Learning models.
+I am a Data Analyst and Computer Science student at NUML based in Multan, Pakistan. I specialize in building end-to-end data pipelines, from SQL extraction and Python cleaning to interactive Power BI dashboards and Machine Learning models.
 
 ### 🛠️ Tech Stack:
 * **Languages:** Python (Pandas, NumPy, Scikit-Learn), SQL
@@ -12,4 +12,4 @@ I am a Data Analyst and Computer Science student at NUML (Class of 2027) based i
 2. **Pakistan Climate Prediction:** Linear Regression & Decision Tree ML models on 55K+ weather records. *(Repository coming soon!)*
 3. **WTC Optimal XI Selector:** Sports analytics using scraped ESPN Cricinfo data. *(Repository coming soon!)*
 
-📫 **Let's Connect:** [LinkedIn](www.linkedin.com/in/alibutt57560) | alibutt57560@gmail.com
+📫 **Let's Connect:** [LinkedIn](https://www.linkedin.com/in/alibutt57560) | alibutt57560@gmail.com
