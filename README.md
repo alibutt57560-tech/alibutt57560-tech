@@ -1,16 +1,15 @@
-## Hi there 👋
+# Hi there, I'm Ali Butt! 👋 📊
 
-<!--
-**alibutt57560-tech/alibutt57560-tech** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+I am a Data Analyst and Computer Science student at NUML (Class of 2027) based in Multan, Pakistan. I specialize in building end-to-end data pipelines, from SQL extraction and Python cleaning to interactive Power BI dashboards and Machine Learning models.
 
-Here are some ideas to get you started:
+### 🛠️ Tech Stack:
+* **Languages:** Python (Pandas, NumPy, Scikit-Learn), SQL
+* **BI & Visualization:** Power BI, Matplotlib, Seaborn
+* **Databases:** PostgreSQL
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+### 🚀 Featured Projects:
+1. **Customer Behavior & Sales Analytics:** E-commerce dashboard using SQL, Python, and Power BI. *(Repository coming soon!)*
+2. **Pakistan Climate Prediction:** Linear Regression & Decision Tree ML models on 55K+ weather records. *(Repository coming soon!)*
+3. **WTC Optimal XI Selector:** Sports analytics using scraped ESPN Cricinfo data. *(Repository coming soon!)*
+
+📫 **Let's Connect:** [LinkedIn](www.linkedin.com/in/alibutt57560) | alibutt57560@gmail.com
